@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+/* Hero */
+.booking-hero {
+  height: 50vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('../images/hotellbokingimg.jpg') no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: #fff;
+  text-align: center;
+}
+
+.booking-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+/* Booking Section */
+.booking-section {
+  padding: 5rem 5%;
+  display: flex;
+  justify-content: center;
+}
+
+.booking-card {
+  flex-basis: 50%;
+  max-width: 600px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.booking-card h2 {
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #2c3e50;
+}
+
+.booking-card label {
+  font-weight: bold;
+  display: block;
+  margin-top: 1rem;
+}
+
+.booking-card input,
+.booking-card select {
+  width: 100%;
+  padding: 0.8rem;
+  margin-top: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.date-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  margin-top: 1.5rem;
+  background: #8e44ad;
+  color: #fff;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.btn:hover {
+  background: #6c3483;
+}
+
+/* Responsive */
+@media(max-width:768px) {
+  .date-row {
+    flex-direction: column;
+  }
+
+  .booking-card {
+    flex-basis: 100%;
+  }
+}

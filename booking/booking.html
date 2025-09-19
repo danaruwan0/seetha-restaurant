@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking | Seetha Hotel</title>
+  <link rel="stylesheet" href="../home.css">
+  <link rel="stylesheet" href="booking.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <h2>Seetha Hotel</h2>
+    </div>
+    <div class="menu-icon" id="menu-icon">
+      <i class="fas fa-bars"></i>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../home.html">Home</a></li>
+      <li><a href="../about/about.html">About Us</a></li>
+      <li><a href="../rooms/rooms.html">Rooms</a></li>
+      <li><a href="../surroundings/surroundings.html">Surroundings</a></li>
+      <li><a href="../contact/contact.html">Contact</a></li>
+      <li><a href="booking.html" class="active">Booking</a></li>
+    </ul>
+  </nav>
+
+  <!-- Booking Hero -->
+  <section class="booking-hero">
+    <h1>Book Your Stay</h1>
+    <p>Secure your perfect room with just a few clicks</p>
+  </section>
+
+  <!-- Booking Form Section -->
+  <section class="booking-section">
+    <div class="booking-card">
+      <h2>Reservation Form</h2>
+      <form id="booking-form">
+        <label>Full Name</label>
+        <input type="text" name="name" placeholder="Enter your name" required>
+
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <label>Phone</label>
+        <input type="tel" name="phone" placeholder="Enter your phone number" required>
+
+        <label>Room Type</label>
+        <select name="room" required>
+          <option value="">Select Room</option>
+          <option>Standard Room</option>
+          <option>Deluxe Suite</option>
+          <option>Executive Suite</option>
+          <option>Deluxe Room</option>
+          <option>Family Suite</option>
+          <option>Presidential Suite</option>
+        </select>
+
+        <div class="date-row">
+          <div>
+            <label>Check-In</label>
+            <input type="date" name="checkin" required>
+          </div>
+          <div>
+            <label>Check-Out</label>
+            <input type="date" name="checkout" required>
+          </div>
+        </div>
+
+        <label>Guests</label>
+        <input type="number" name="guests" min="1" value="1" required>
+
+        <button type="submit" class="btn">Confirm Booking</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Seetha Hotel</h3>
+        <p>123 Main Street, City, Country</p>
+      </div>
+      <div class="footer-section">
+        <h3>Contact Us</h3>
+        <p>Phone: +123 456 7890</p>
+        <p>Email: info@seethahotel.com</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="../home.html">Home</a></li>
+          <li><a href="../about.html" class="active">About Us</a></li>
+          <li><a href="../rooms/rooms.html">Rooms</a></li>
+          <li><a href="../surroundings/surroundings.html">Surroundings</a></li>
+          <li><a href="../contact/contact.html">Contact</a></li>
+          <li><a href="booking/booking.html">Booking</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2023 Seetha Hotel. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="booking.js"></script>
+</body>
+
+</html>
